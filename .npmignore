@@ -1,0 +1,43 @@
+# Source files (only ship build/)
+*.ts
+!*.d.ts
+tsconfig.json
+
+# Tests
+test.ts
+*.test.ts
+*.spec.ts
+
+# Documentation (keep README.md)
+DEPLOYMENT.md
+DEPLOYMENT_SSE.md
+PROJECT_SUMMARY.md
+QUICKSTART.md
+USAGE_EXAMPLES.md
+
+# Git
+.git/
+.gitignore
+.github/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Development
+node_modules/
+coverage/
+.cache/

@@ -1,0 +1,56 @@
+{
+  "name": "@wenbochang888/mcp-identity-service",
+  "version": "1.0.0",
+  "description": "MCP 服务：中国身份证号生成、验证和解析",
+  "type": "module",
+  "bin": "./build/index.js",
+  "main": "./build/index.js",
+  "files": [
+    "build",
+    "data"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "npm run build && node build/index.js",
+    "watch": "tsc --watch",
+    "test": "npm run build && node build/test.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "idcard",
+    "china",
+    "身份证",
+    "model-context-protocol",
+    "identity",
+    "validation"
+  ],
+  "author": "wenbochang888",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wenbochang888/mcp-identity-service.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wenbochang888/mcp-identity-service/issues"
+  },
+  "homepage": "https://github.com/wenbochang888/mcp-identity-service#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.10.0",
+    "china-division": "^2.7.0",
+    "express": "^4.21.2",
+    "zod": "^3.24.2",
+    "zod-to-json-schema": "3.24.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}
